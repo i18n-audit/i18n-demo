@@ -1,0 +1,21 @@
+{
+  " ": "TODO: ",
+  "Add": "TODO:Add",
+  "Add, complete, and remove tasks locally.": "TODO:Add, complete, and remove tasks locally.",
+  "Clear completed": "TODO:Clear completed",
+  "Created at": "TODO:Created at",
+  "Done": "TODO:Done",
+  "Language": "TODO:Language",
+  "Laravel-side translations": "TODO:Laravel-side translations",
+  "Mark all done": "TODO:Mark all done",
+  "No tasks yet.": "TODO:No tasks yet.",
+  "Pending": "TODO:Pending",
+  "Remove": "TODO:Remove",
+  "Server translated texts": "TODO:Server translated texts",
+  "Simple Todo App": "TODO:Simple Todo App",
+  "This line comes from Laravel JSON translations.": "TODO:This line comes from Laravel JSON translations.",
+  "Unused backend probe text": "TODO:Unused backend probe text",
+  "What needs to be done?": "TODO:What needs to be done?",
+  "auth.failed": "TODO:auth.failed",
+  "passwords.reset": "TODO:passwords.reset"
+}
