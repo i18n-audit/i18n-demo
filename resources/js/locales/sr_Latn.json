@@ -1,15 +1,14 @@
 {
-    "Simple Todo App": "Jednostavna todo aplikacija",
-    "Add, complete, and remove tasks locally.": "Dodaj, završi i obriši zadatke lokalno.",
-    "Language": "Jezik",
-    "What needs to be done?": "Šta treba uraditi?",
-    "Add": "Dodaj",
-    "Mark all done": "Označi sve kao završeno",
-    "Clear completed": "Obriši završene",
-    "No tasks yet.": "Još nema zadataka.",
-    "Done": "Završeno",
-    "Pending": "Na čekanju",
-    "Created at": "Kreirano",
-    "Laravel-side translations": "Prevod sa Laravel strane",
-    "Unused frontend probe text": "Neiskorišćen frontend probni tekst"
+  "Add": "Dodaj",
+  "Add, complete, and remove tasks locally.": "Dodaj, završi i obriši zadatke lokalno.",
+  "Clear completed": "Obriši završene",
+  "Created at": "Kreirano",
+  "Done": "Završeno",
+  "Language": "Jezik",
+  "Laravel-side translations": "Prevod sa Laravel strane",
+  "Mark all done": "Označi sve kao završeno",
+  "No tasks yet.": "Još nema zadataka.",
+  "Pending": "Na čekanju",
+  "Simple Todo App": "Jednostavna todo aplikacija",
+  "What needs to be done?": "Šta treba uraditi?"
 }
