@@ -1,9 +1,5 @@
 {
-    "Server translated texts": "Тексты, переведенные на сервере",
-    "This line comes from Laravel JSON translations.": "Эта строка берется из JSON-переводов Laravel.",
-    "Unused backend probe text": "Неиспользуемый серверный тестовый текст",
-    "Simple Todo App": "Простое todo-приложение",
-    "Add": "Добавить",
-    "Remove": "Удалить",
-    "Unused phrase for scanner test": "Неиспользуемая фраза для теста сканера"
+  "Server translated texts": "Тексты, переведенные на сервере",
+  "This line comes from Laravel JSON translations.": "Эта строка берется из JSON-переводов Laravel.",
+  "Unused backend probe text": "Неиспользуемый серверный тестовый текст"
 }
