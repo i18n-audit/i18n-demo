@@ -1,0 +1,10 @@
+{
+    "Server translated texts": "Serverseitig übersetzte Texte",
+    "This line comes from Laravel JSON translations.": "Diese Zeile stammt aus Laravel-JSON-Übersetzungen.",
+    "Simple Todo App": "Einfache Todo-App",
+    "Add": "Hinzufügen",
+    "Remove": "Entfernen",
+    "No tasks yet.": "Noch keine Aufgaben.",
+    "Legacy placeholder text": "Veralteter Platzhaltertext",
+    "Unused backend probe text": "Nicht verwendeter Backend-Testtext"
+}

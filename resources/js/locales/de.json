@@ -1,0 +1,15 @@
+{
+    "Simple Todo App": "Einfache Todo-App",
+    "Add, complete, and remove tasks locally.": "Aufgaben lokal hinzufügen, abschließen und löschen.",
+    "Language": "Sprache",
+    "What needs to be done?": "Was muss erledigt werden?",
+    "Add": "Hinzufügen",
+    "Mark all done": "Alle als erledigt markieren",
+    "No tasks yet.": "Noch keine Aufgaben.",
+    "Done": "Erledigt",
+    "Pending": "Offen",
+    "Created at": "Erstellt am",
+    "Remove": "Entfernen",
+    "Laravel-side translations": "Übersetzungen von Laravel",
+    "Legacy frontend only string": "Veralteter Nur-Frontend-Text"
+}

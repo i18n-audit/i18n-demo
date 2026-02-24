@@ -1,0 +1,17 @@
+{
+    "Simple Todo App": "Simple Todo App",
+    "Add, complete, and remove tasks locally.": "Add, complete, and remove tasks locally.",
+    "Language": "Language",
+    "What needs to be done?": "What needs to be done?",
+    "Add": "Add",
+    "Mark all done": "Mark all done",
+    "Clear completed": "Clear completed",
+    "No tasks yet.": "No tasks yet.",
+    "Done": "Done",
+    "Pending": "Pending",
+    "Created at": "Created at",
+    "Remove": "Remove",
+    "Laravel-side translations": "Laravel-side translations",
+    "Unused frontend probe text": "Unused frontend probe text",
+    "Legacy frontend only string": "Legacy frontend only string"
+}

@@ -1,0 +1,15 @@
+{
+    "Simple Todo App": "Простое todo-приложение",
+    "Add, complete, and remove tasks locally.": "Добавляйте, завершайте и удаляйте задачи локально.",
+    "Language": "Язык",
+    "What needs to be done?": "Что нужно сделать?",
+    "Add": "Добавить",
+    "Clear completed": "Удалить завершенные",
+    "No tasks yet.": "Пока нет задач.",
+    "Done": "Сделано",
+    "Pending": "В процессе",
+    "Created at": "Создано",
+    "Remove": "Удалить",
+    "Laravel-side translations": "Переводы на стороне Laravel",
+    "Unused frontend probe text": "Неиспользуемый тестовый текст фронтенда"
+}
